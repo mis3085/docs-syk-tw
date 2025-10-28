@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smp.syk-tw.com/sitemap.xml
